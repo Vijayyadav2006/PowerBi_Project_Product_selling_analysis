@@ -55,8 +55,7 @@ Key Insights
 - Track repeat orders across product categories to identify retention
   opportunities.
  Dashboard Preview
-Add your dashboard screenshot to the repository with the filename
-Dashboard.png, then use:
+![Power BI Dashboard](Screenshot%202026-12-26%20174022.png)
 
  Conclusion
 This project helped me practice building an interactive Power BI
